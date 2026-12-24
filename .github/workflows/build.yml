@@ -1,0 +1,39 @@
+name: Build APK
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      # "bash gradlew" works even if the executable bit was lost on upload.
+      # Signing with the repo's debug.keystore lets new builds install over old ones.
+      - name: Build APK
+        run: >
+          bash gradlew assembleDebug --stacktrace
+          "-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8"
+          -Pandroid.injected.signing.store.file="$GITHUB_WORKSPACE/debug.keystore"
+          -Pandroid.injected.signing.store.password=android
+          -Pandroid.injected.signing.key.alias=androiddebugkey
+          -Pandroid.injected.signing.key.password=android
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AstrologyCalendar-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

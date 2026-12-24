@@ -1,0 +1,113 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:id="@+id/cal_root" android:background="@color/calendar_bg">
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" >
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+<ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="52dp" android:adjustViewBounds="true" android:src="@drawable/astro_header" android:importantForAccessibility="no"/>
+<ImageView android:id="@+id/cal_menu" android:layout_width="48dp" android:layout_height="48dp" android:padding="11dp" android:src="@drawable/ic_astro_menu" android:contentDescription="Menu" android:background="?android:attr/selectableItemBackgroundBorderless" android:layout_marginTop="6dp"/>
+
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/cal_title" android:layout_marginStart="56dp" android:layout_marginTop="8dp" android:layout_marginEnd="48dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Astrology Calendar" android:textSize="24sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold" android:maxLines="1"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Panchang • Muhurat • Astrology" android:textSize="12sp" android:textColor="#B9AFCB" />
+</LinearLayout>
+
+<ImageView android:id="@+id/cal_bell" android:layout_width="48dp" android:layout_height="48dp" android:padding="11dp" android:src="@drawable/ic_astro_bell" android:contentDescription="Today" android:background="?android:attr/selectableItemBackgroundBorderless" android:layout_gravity="end" android:layout_marginTop="6dp"/>
+
+</FrameLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/astro_card" android:layout_marginHorizontal="12dp" android:layout_marginTop="10dp" android:padding="12dp" android:gravity="center_vertical">
+<LinearLayout android:layout_width="86dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+<TextView android:id="@+id/cal_weekday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="15sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold"/>
+<TextView android:id="@+id/cal_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="44sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold"/>
+<TextView android:id="@+id/cal_month_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold"/>
+</LinearLayout>
+<View android:layout_width="1dp" android:layout_height="80dp" android:background="#55FFD27A"/>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:paddingStart="10dp">
+<TextView android:id="@+id/cal_paksha" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold"/>
+<TextView android:id="@+id/cal_tithi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="15sp" android:textColor="#FFFFFF" />
+<TextView android:id="@+id/cal_nakshatra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="#FFFFFF" />
+<TextView android:id="@+id/cal_yoga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="#FFFFFF" />
+</LinearLayout>
+<ImageView android:layout_width="52dp" android:layout_height="52dp" android:src="@drawable/astro_moon" android:importantForAccessibility="no"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/astro_card" android:layout_marginHorizontal="12dp" android:layout_marginTop="10dp" android:padding="6dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:id="@+id/cal_prev" android:layout_width="48dp" android:layout_height="wrap_content" android:text="‹" android:textSize="30sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:id="@+id/cal_month" android:layout_width="0dp" android:layout_height="wrap_content" android:text="" android:textSize="20sp" android:textColor="#FFFFFF" android:fontFamily="serif" android:textStyle="bold" android:gravity="center" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_next" android:layout_width="48dp" android:layout_height="wrap_content" android:text="›" android:textSize="30sp" android:textColor="#FFD27A" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Sun" android:textSize="13sp" android:textColor="#FF5A5A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Mon" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tue" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Wed" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Thu" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Fri" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+<TextView android:id="@+id/cal_sat" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Sat" android:textSize="13sp" android:textColor="#FFD27A" android:gravity="center" android:layout_weight="1" android:paddingVertical="8dp" android:textStyle="bold"/>
+</LinearLayout>
+<com.kizitonwose.calendar.view.CalendarView android:id="@+id/calendar_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:cv_dayViewResource="@layout/calendar_day_layout" app:cv_daySize="rectangle" app:cv_orientation="horizontal" app:cv_scrollPaged="true"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/astro_card" android:layout_marginHorizontal="12dp" android:layout_marginTop="10dp" android:padding="12dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="❀ Today’s Highlights" android:textSize="15sp" android:textColor="#FFD27A" android:fontFamily="serif" android:textStyle="bold" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_details" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="View Details →" android:textSize="12sp" android:textColor="#B98CFF" android:padding="6dp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="8dp">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:paddingHorizontal="6dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="☀ Sunrise" android:textSize="12sp" android:textColor="#B9AFCB" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_sunrise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="12sp" android:textColor="#FFFFFF" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:paddingHorizontal="6dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="☾ Moonrise" android:textSize="12sp" android:textColor="#B9AFCB" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_moonrise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="12sp" android:textColor="#FFFFFF" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="8dp">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:paddingHorizontal="6dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="☀ Sunset" android:textSize="12sp" android:textColor="#B9AFCB" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_sunset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="12sp" android:textColor="#FFFFFF" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_weight="1" android:paddingHorizontal="6dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="☽ Moonset" android:textSize="12sp" android:textColor="#B9AFCB" android:layout_weight="1"/>
+<TextView android:id="@+id/cal_moonset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="12sp" android:textColor="#FFFFFF" />
+</LinearLayout>
+</LinearLayout>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New Delhi • IST" android:textSize="10sp" android:textColor="#B9AFCB" android:paddingTop="6dp" android:layout_marginStart="6dp"/>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="8dp" android:paddingVertical="10dp">
+<LinearLayout android:layout_width="0dp" android:layout_height="80dp" android:orientation="vertical" android:id="@+id/cal_btn_muhurat" android:layout_weight="1" android:layout_marginHorizontal="4dp" android:gravity="center" android:background="@drawable/astro_card">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="◷" android:textSize="24sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Muhurat&#10;Finder" android:textSize="11sp" android:textColor="#FFFFFF" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="80dp" android:orientation="vertical" android:id="@+id/cal_btn_rashi" android:layout_weight="1" android:layout_marginHorizontal="4dp" android:gravity="center" android:background="@drawable/astro_card">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✴" android:textSize="24sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rashi&#10;Details" android:textSize="11sp" android:textColor="#FFFFFF" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="80dp" android:orientation="vertical" android:id="@+id/cal_btn_panchang" android:layout_weight="1" android:layout_marginHorizontal="4dp" android:gravity="center" android:background="@drawable/astro_card">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="♄" android:textSize="24sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Panchang" android:textSize="11sp" android:textColor="#FFFFFF" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="80dp" android:orientation="vertical" android:id="@+id/cal_btn_settings" android:layout_weight="1" android:layout_marginHorizontal="4dp" android:gravity="center" android:background="@drawable/astro_card">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⚙" android:textSize="24sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textSize="11sp" android:textColor="#FFFFFF" android:gravity="center"/>
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+</ScrollView>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/astro_card">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/cal_nav_home" android:layout_weight="1" android:gravity="center" android:paddingVertical="6dp" android:background="?android:attr/selectableItemBackground">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⌂" android:textSize="22sp" android:textColor="#FFD27A" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="11sp" android:textColor="#FFD27A" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/cal_nav_horoscope" android:layout_weight="1" android:gravity="center" android:paddingVertical="6dp" android:background="?android:attr/selectableItemBackground">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☆" android:textSize="22sp" android:textColor="#B9AFCB" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Horoscope" android:textSize="11sp" android:textColor="#B9AFCB" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/cal_nav_calendar" android:layout_weight="1" android:gravity="center" android:paddingVertical="6dp" android:background="?android:attr/selectableItemBackground">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▦" android:textSize="22sp" android:textColor="#B9AFCB" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calendar" android:textSize="11sp" android:textColor="#B9AFCB" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/cal_nav_more" android:layout_weight="1" android:gravity="center" android:paddingVertical="6dp" android:background="?android:attr/selectableItemBackground">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⋯" android:textSize="22sp" android:textColor="#B9AFCB" android:gravity="center"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="More" android:textSize="11sp" android:textColor="#B9AFCB" android:gravity="center"/>
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,30 @@
+<resources>
+
+    <style name="Theme.Astrology" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="windowNoTitle">true</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.Rikka.Material3</item>
+            <item name="colorPrimary">#FFD27A</item>
+        <item name="colorOnPrimary">#2A1800</item>
+        <item name="colorPrimaryContainer">#3A2A5E</item>
+        <item name="colorOnPrimaryContainer">#F3ECFF</item>
+        <item name="colorSecondary">#FFD27A</item>
+        <item name="colorOnSecondary">#2A1800</item>
+        <item name="colorSecondaryContainer">#3A2A5E</item>
+        <item name="colorOnSecondaryContainer">#F3ECFF</item>
+        <item name="android:colorBackground">#0D0820</item>
+        <item name="colorOnBackground">#F3ECFF</item>
+        <item name="colorSurface">#0D0820</item>
+        <item name="colorOnSurface">#F3ECFF</item>
+        <item name="colorOnSurfaceVariant">#C5B8DC</item>
+        <item name="colorSurfaceVariant">#1C1233</item>
+        <item name="colorOutline">#FFD27A</item>
+        <item name="colorSurfaceContainerLowest">#0D0820</item>
+        <item name="colorSurfaceContainerLow">#1C1233</item>
+        <item name="colorSurfaceContainer">#1C1233</item>
+        <item name="colorSurfaceContainerHigh">#1C1233</item>
+        <item name="colorSurfaceContainerHighest">#1C1233</item>
+</style>
+
+</resources>
